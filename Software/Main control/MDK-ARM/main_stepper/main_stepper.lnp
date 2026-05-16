@@ -1,0 +1,26 @@
+--cpu=Cortex-M4.fp.sp
+"main_stepper\startup_stm32f411xe.o"
+"main_stepper\main.o"
+"main_stepper\stm32f4xx_it.o"
+"main_stepper\stm32f4xx_hal_msp.o"
+"main_stepper\stm32f4xx_hal_tim.o"
+"main_stepper\stm32f4xx_hal_tim_ex.o"
+"main_stepper\stm32f4xx_hal_rcc.o"
+"main_stepper\stm32f4xx_hal_rcc_ex.o"
+"main_stepper\stm32f4xx_hal_flash.o"
+"main_stepper\stm32f4xx_hal_flash_ex.o"
+"main_stepper\stm32f4xx_hal_flash_ramfunc.o"
+"main_stepper\stm32f4xx_hal_gpio.o"
+"main_stepper\stm32f4xx_hal_dma_ex.o"
+"main_stepper\stm32f4xx_hal_dma.o"
+"main_stepper\stm32f4xx_hal_pwr.o"
+"main_stepper\stm32f4xx_hal_pwr_ex.o"
+"main_stepper\stm32f4xx_hal_cortex.o"
+"main_stepper\stm32f4xx_hal.o"
+"main_stepper\stm32f4xx_hal_exti.o"
+"main_stepper\stm32f4xx_hal_uart.o"
+"main_stepper\system_stm32f4xx.o"
+--strict --scatter "main_stepper\main_stepper.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "main_stepper.map" -o main_stepper\main_stepper.axf
